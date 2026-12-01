@@ -1,0 +1,24 @@
+[
+  {
+    "id": "festival",
+    "prompt": "Extrae solo JSON con las claves fecha y comuna. Texto ficticio: El festival tendrá lugar el 15 de enero de 2027 en Talca. Usa fecha ISO YYYY-MM-DD.",
+    "expected": {
+      "fecha": "2027-01-15",
+      "comuna": "Talca"
+    }
+  },
+  {
+    "id": "cupos",
+    "prompt": "Devuelve solo JSON con la clave cupos_disponibles (entero). Un taller ficticio tiene 20 cupos, 13 inscritos.",
+    "expected": {
+      "cupos_disponibles": 7
+    }
+  },
+  {
+    "id": "horario",
+    "prompt": "Devuelve solo JSON con la clave hora en formato HH:MM de 24 horas. La función ficticia comienza a las siete y media de la tarde.",
+    "expected": {
+      "hora": "19:30"
+    }
+  }
+]
